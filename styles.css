@@ -66,6 +66,8 @@ p { margin: 0; }
 .items input { width: 19px; height: 19px; margin: 0; flex: none; accent-color: #216041; cursor: pointer; }
 .items input:checked + span { text-decoration: line-through; color: var(--muted); }
 .items small { margin-inline-start: auto; white-space: nowrap; color: var(--muted); }
+#done-title { margin: 20px 0 0; color: var(--muted); font-size: .9rem; }
+#done-items { margin-top: 3px; }
 .list-card form { display: flex; gap: 9px; }
 .list-card form input { flex: 1; min-width: 0; border: 1px solid #aeb9a5; border-radius: 999px; padding-inline: 15px; background: transparent; color: var(--ink); }
 .list-card button { padding: 0; width: 49px; font-size: 1.55rem; }

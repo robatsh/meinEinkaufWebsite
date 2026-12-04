@@ -27,17 +27,38 @@ if (hostingUrl) {
 }
 
 const items = document.querySelector("#items");
+const doneItems = document.querySelector("#done-items");
+const doneSection = document.querySelector("#done-section");
+const doneTitle = document.querySelector("#done-title");
 const count = document.querySelector("#count");
 const form = document.querySelector("#add-item");
 const field = document.querySelector("#item-name");
+const itemOrder = new Map(
+  Array.from(document.querySelectorAll("#list-demo .items li"), (item, index) => [item, index]),
+);
 
 function updateCount() {
-  const checkboxes = items.querySelectorAll("input[type=checkbox]");
-  const open = items.querySelectorAll("input[type=checkbox]:not(:checked)");
-  count.textContent = `${open.length} offen · ${checkboxes.length} gesamt`;
+  const open = items.childElementCount;
+  const done = doneItems.childElementCount;
+  count.textContent = `${open} offen · ${open + done} gesamt`;
+  doneTitle.textContent = `Erledigt (${done})`;
+  doneSection.hidden = done === 0;
 }
 
-items.addEventListener("change", updateCount);
+document.querySelector("#list-demo").addEventListener("change", (event) => {
+  const checkbox = event.target;
+  if (!checkbox.matches("input[type=checkbox]")) return;
+
+  const item = checkbox.closest("li");
+  const destination = checkbox.checked ? doneItems : items;
+  const next = Array.from(destination.children).find(
+    (candidate) => itemOrder.get(candidate) > itemOrder.get(item),
+  );
+  const wasFocused = document.activeElement === checkbox;
+  destination.insertBefore(item, next ?? null);
+  updateCount();
+  if (wasFocused) checkbox.focus();
+});
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   const name = field.value.trim();
@@ -51,6 +72,7 @@ form.addEventListener("submit", (event) => {
   title.textContent = name;
   label.append(checkbox, title);
   item.append(label);
+  itemOrder.set(item, itemOrder.size);
   items.append(item);
   form.reset();
   field.focus();

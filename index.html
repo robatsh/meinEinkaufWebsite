@@ -55,12 +55,12 @@
         <article class="feature">
           <span class="feature-icon" aria-hidden="true">✓</span>
           <h3>Entspannt abhaken</h3>
-          <p>Der Einkaufsmodus hat große Bedienelemente und hält den Bildschirm an. Nach dem Einkauf räumst du erledigte Artikel auf einmal weg.</p>
+          <p>Abgehakte Artikel wandern nach unten. Der Einkaufsmodus hat große Bedienelemente und hält auf Android den Bildschirm an. Erledigtes räumst du gesammelt weg.</p>
         </article>
         <article class="feature">
           <span class="feature-icon" aria-hidden="true">◎</span>
           <h3>Zusammen einkaufen</h3>
-          <p>Teile Listen über deinen eigenen Server und lade deinen Haushalt per QR-Code oder Link ein. Gleiche Artikel landen in einer Zeile, die Mengen werden addiert und du siehst, wer sich was wünscht.</p>
+          <p>Teile Listen über deinen eigenen Server und lade andere per QR-Code oder Link ein. Du kannst mehreren Haushalten angehören und Listen zwischen ihnen verschieben. Gleiche Artikel erscheinen in einer Zeile und umrechenbare Mengen werden addiert.</p>
         </article>
       </div>
     </section>
@@ -72,7 +72,7 @@
         <p>Probier direkt hier aus, wie sich eine Einkaufsliste anfühlt. Die Änderungen bleiben in dieser Vorschau.</p>
         <img src="assets/markt.webp" loading="lazy" alt="" width="1536" height="1024">
       </div>
-      <div class="list-card">
+      <div class="list-card" id="list-demo">
         <div class="list-title">
           <h3>Wocheneinkauf</h3>
           <p id="count" aria-live="polite">4 offen · 5 gesamt</p>
@@ -82,8 +82,13 @@
           <li><label><input type="checkbox"><span>Zitronen</span><small>3 Stk.</small></label></li>
           <li><label><input type="checkbox"><span>Hafermilch</span><small>2 l</small></label></li>
           <li><label><input type="checkbox"><span>Rucola</span></label></li>
-          <li><label><input type="checkbox" checked><span>Sauerteigbrot</span><small>1 Stk.</small></label></li>
         </ul>
+        <section id="done-section" aria-labelledby="done-title">
+          <h4 id="done-title">Erledigt (1)</h4>
+          <ul class="items" id="done-items">
+            <li><label><input type="checkbox" checked><span>Sauerteigbrot</span><small>1 Stk.</small></label></li>
+          </ul>
+        </section>
         <form id="add-item">
           <label class="sr-only" for="item-name">Neuer Artikel</label>
           <input id="item-name" name="article" placeholder="Neuer Artikel" required maxlength="80">
@@ -103,7 +108,8 @@
         <dl>
           <div><dt>Offline weiter einkaufen</dt><dd>Änderungen werden abgeglichen, sobald dein Gerät wieder Verbindung zum Server hat.</dd></div>
           <div><dt>Ende-zu-Ende-verschlüsselt</dt><dd>Listen- und Artikelinhalte werden vor dem Abgleich auf den Geräten verschlüsselt.</dd></div>
-          <div><dt>Andere Apps anbinden</dt><dd>Über einen API-Schlüssel können andere Apps Artikel auf eine Liste setzen und den Kaufstatus abfragen.</dd></div>
+          <div><dt>Andere Apps anbinden</dt><dd>Eine Rezept-App kann über einen API-Schlüssel Zutaten auf eine bestimmte Liste setzen. Wenn du Rückmeldungen aktivierst, kann sie den Kaufstatus ihrer eigenen Artikel abfragen.</dd></div>
+          <div><dt>Zugänge und Sicherungen verwalten</dt><dd>Du regelst, wer sich registrieren darf. Der Server erstellt täglich Sicherungen seiner Datenbank.</dd></div>
         </dl>
       </div>
     </section>
