@@ -39,7 +39,7 @@
         <li><span aria-hidden="true">✓</span> Kostenlos &amp; ohne Abo</li>
         <li><span aria-hidden="true">✓</span> Offline &amp; ohne Konto</li>
         <li><span aria-hidden="true">✓</span> Ohne Werbung &amp; Tracking</li>
-        <li><span aria-hidden="true">✓</span> Optional mit eigenem Server</li>
+        <li><span aria-hidden="true">✓</span> <a href="#selfhosting">Optional mit eigenem Server</a></li>
       </ul>
     </section>
 
@@ -121,18 +121,30 @@
 
     <section class="hosting" id="selfhosting" aria-labelledby="hosting-title">
       <div class="wrap hosting-inner">
-        <div>
+        <div class="hosting-intro">
           <p class="eyebrow">OPTIONALES SELFHOSTING</p>
-          <h2 id="hosting-title">Dein Haushalt.<br>Dein Server.</h2>
-          <p>Wenn ihr Listen teilen wollt, könnt ihr den Server selbst mit Docker betreiben. Der Server liefert auch die Web-App aus, damit ihr eure Liste im Browser öffnen könnt.</p>
+          <h2 id="hosting-title">Deine Listen.<br>Deine Server.</h2>
+        </div>
+        <div class="hosting-summary">
+          <p>Teilt Einkaufslisten über einen eigenen meinEinkauf-Server. Mit Docker Compose bekommt ihr die Web-App gleich dazu. In der Android-App und im Browser habt ihr eure Haushalte und Listen an einem Ort.</p>
           <a class="button secondary" data-hosting-link hidden>Selfhosting-Anleitung</a>
         </div>
-        <dl>
-          <div><dt>Offline weiter einkaufen</dt><dd>Änderungen werden abgeglichen, sobald dein Gerät wieder Verbindung zum Server hat.</dd></div>
-          <div><dt>Ende-zu-Ende-verschlüsselt</dt><dd>Listen- und Artikelinhalte werden vor dem Abgleich auf den Geräten verschlüsselt.</dd></div>
-          <div><dt>Andere Apps anbinden</dt><dd>Eine Rezept-App kann über einen API-Schlüssel Zutaten auf eine bestimmte Liste setzen. Wenn du Rückmeldungen aktivierst, kann sie den Kaufstatus ihrer eigenen Artikel abfragen.</dd></div>
-          <div><dt>Zugänge und Sicherungen verwalten</dt><dd>Du regelst, wer sich registrieren darf. Der Server erstellt täglich Sicherungen seiner Datenbank.</dd></div>
+        <dl class="hosting-grid">
+          <div><dt>Per QR-Code oder Link einladen</dt><dd>Zeig den QR-Code in der Android-App oder im Browser an, oder verschick den Einladungslink. Auf Android kannst du direkt in meinEinkauf scannen. Für den Beitritt im Browser öffnest du den Link oder scannst den QR-Code mit der Kamera-App.</dd></div>
+          <div><dt>Mehrere Server gleichzeitig</dt><dd>Ein Gerät kann mit mehreren Haushalten auf demselben oder auf verschiedenen Servern verbunden sein. So kannst du deine Familienliste und die WG-Liste in derselben App führen, auch wenn sie auf unterschiedlichen Servern liegen.</dd></div>
+          <div><dt>Ende-zu-Ende-verschlüsselt</dt><dd>Beim regulären Abgleich verschlüsseln die Geräte Listen- und Artikelinhalte vor der Übertragung. Die Haushaltsschlüssel liegen auf den verbundenen Geräten. Der Server verwaltet Konten und Mitgliedschaften.</dd></div>
+          <div><dt>Auch ohne Verbindung weiterarbeiten</dt><dd>Bereits verfügbare gemeinsame Listen lassen sich offline bearbeiten. Sobald der Server wieder erreichbar ist, werden Änderungen nachgereicht. Abhaken und Änderungen am Artikel werden getrennt abgeglichen.</dd></div>
+          <div><dt>Rezepte und andere Apps anbinden</dt><dd>Über die API kann eine Rezept-App Zutaten auf eine bestimmte Liste setzen. Verwalter können Schlüssel pro Liste vergeben, mit Ablaufdatum und Tageslimit versehen oder pausieren. Kaufstatus-Rückmeldungen für die eingereichten Artikel sind optional.</dd></div>
+          <div><dt>Haushalte und Geräte verwalten</dt><dd>Verwalter können Mitglieder entfernen und Rollen ändern. Du kannst eigene Geräte einzeln abmelden und Listen einem Haushalt zuordnen, zwischen Haushalten verschieben oder wieder lokal führen.</dd></div>
         </dl>
+        <div class="hosting-admin">
+          <h3>Adminbereich für deinen Server</h3>
+          <dl>
+            <div><dt>Registrierung steuern</dt><dd>Öffne die Registrierung, beschränke sie auf Einladungen oder einen Code oder schließe sie. Sieh die letzte Aktivität von Konten und sperre, entsperre oder lösche sie.</dd></div>
+            <div><dt>E-Mail einrichten</dt><dd>Konfiguriere SMTP und verschicke eine Testmail. Damit kannst du E-Mail-Bestätigung, Passwort-Reset und Benachrichtigungen bei neuen Konten anbieten.</dd></div>
+            <div><dt>Sicherungen im Blick behalten</dt><dd>Der Server sichert die Datenbank täglich und vor Migrationen. Du siehst die Sicherungen im Adminbereich und kannst sie per Kommandozeile erstellen oder wiederherstellen.</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
