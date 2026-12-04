@@ -20,3 +20,4 @@ Das App-Symbol stammt aus dem App-Projekt. Die Wocheneinkaufsliste im Hero stamm
 
 - `assets/hero.webp` – Frontales Smartphone in einer Hand mit rostorangefarbenem Strickärmel, frisches Marktgemüse und dunkelgrüner Hintergrund, fotografisch mit direktem Licht. Die App-Ansicht wurde in das Display eingesetzt.
 - `assets/markt.webp` – Draufsicht auf ein grünes Einkaufsnetz mit Zitronen, Tomaten, Blattgemüse und Baguette auf orangefarbener Fläche, mit harten Nachmittagsschatten.
+- `assets/entwicklungsteam.webp` – Mit dem integrierten OpenAI-Bildmodell erstelltes Footer-Piktogramm. Der Bildprompt zeigt einen Menschen zwischen zwei freundlichen, handhaltenden Robotern in Dunkelgrün und Rostorange, mit transparentem Hintergrund und ohne Schrift oder Markenlogos.
