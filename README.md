@@ -1,0 +1,22 @@
+﻿# meinEinkauf Landingpage
+
+Statische Website für GitHub Pages. HTML, CSS und JavaScript laufen ohne Build-Schritt und ohne externe Skripte oder Schriftdateien.
+
+## Lokal ansehen
+
+Im Projektordner `py -m http.server 8765 --bind 127.0.0.1` ausführen und [die Vorschau](http://127.0.0.1:8765/) öffnen.
+
+## Zum Release
+
+1. In [release.js](release.js) unter `androidUrl` den öffentlich erreichbaren HTTPS-Link zur APK, zum Store oder zur Release-Seite eintragen. Beide Downloadbuttons wechseln automatisch von der Demo auf diesen Link.
+2. Optional unter `selfHostingUrl` die öffentliche Installationsanleitung eintragen. Das blendet den Link im Selfhosting-Abschnitt ein.
+3. Links in einem abgemeldeten Browser prüfen. In den Einstellungen des Website-Repos unter **Pages** den Branch `main` und das Verzeichnis `/ (root)` auswählen, wenn die Seite öffentlich online gehen soll.
+
+Bis zum Release bleiben beide Werte leer. Die Startseite und die interaktive Demo funktionieren in diesem Zustand vollständig. Die Demo speichert und überträgt keine Eingaben.
+
+## Bilder
+
+Das App-Symbol stammt aus dem App-Projekt. Die Wocheneinkaufsliste im Hero stammt aus der Flutter-Web-App mit Beispieldaten. Die beiden Fotos wurden mit dem integrierten OpenAI-Bildmodell erstellt und als WebP eingebunden.
+
+- `assets/hero.webp` – Frontales Smartphone in einer Hand mit rostorangefarbenem Strickärmel, frisches Marktgemüse und dunkelgrüner Hintergrund, fotografisch mit direktem Licht. Die App-Ansicht wurde in das Display eingesetzt.
+- `assets/markt.webp` – Draufsicht auf ein grünes Einkaufsnetz mit Zitronen, Tomaten, Blattgemüse und Baguette auf orangefarbener Fläche, mit harten Nachmittagsschatten.

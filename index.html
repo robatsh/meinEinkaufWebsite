@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ea">
+  <meta name="description" content="meinEinkauf ist die kostenlose Einkaufsliste für Android. Offline und ohne Konto loslegen oder Listen über deinen eigenen Server teilen.">
+  <title>meinEinkauf – Deine Liste. Dein Einkauf.</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="release.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <header class="top wrap" id="start">
+    <a class="brand" href="#start"><img src="assets/app-icon.png" alt="" width="34" height="34">meinEinkauf</a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#funktionen">Funktionen</a>
+      <a href="#selfhosting">Selfhosting</a>
+      <a class="nav-cta" href="#android">Android</a>
+    </nav>
+  </header>
+  <main id="inhalt">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span> DIE EINKAUFSLISTE FÜR ANDROID</p>
+        <h1 id="hero-title">Deine Liste.<br>Dein <em>Einkauf.</em></h1>
+        <p class="intro">Vom schnellen „2 kg Mehl“ bis zum Wocheneinkauf für die ganze Familie. Alle Listen an einem Ort, auch wenn im Laden das Netz weg ist.</p>
+        <div class="actions">
+          <a class="button primary" href="#demo" data-download-cta>Liste ausprobieren</a>
+          <a class="button secondary" href="#funktionen">Funktionen entdecken</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/hero.webp" alt="Eine Hand hält ein Smartphone mit dem Wocheneinkauf in meinEinkauf. Daneben liegen frische Zutaten." width="1448" height="1086" fetchpriority="high">
+      </figure>
+      <ul class="benefits" aria-label="Auf einen Blick">
+        <li><span aria-hidden="true">✓</span> Kostenlos &amp; ohne Abo</li>
+        <li><span aria-hidden="true">✓</span> Offline &amp; ohne Konto</li>
+        <li><span aria-hidden="true">✓</span> Ohne Werbung &amp; Tracking</li>
+        <li><span aria-hidden="true">✓</span> Optional mit eigenem Server</li>
+      </ul>
+    </section>
+
+    <section class="features wrap" id="funktionen" aria-labelledby="features-title">
+      <p class="eyebrow">FUNKTIONEN</p>
+      <h2 id="features-title">Vom ersten Eintrag<br>bis zum letzten Haken.</h2>
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">+</span>
+          <h3>Schnell aufgeschrieben</h3>
+          <p>Tippe „2 kg Mehl“ und die App trennt Artikel, Menge und Einheit. Lege für den Wocheneinkauf, die Party oder den Baumarkt eigene Listen an.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">✓</span>
+          <h3>Entspannt abhaken</h3>
+          <p>Der Einkaufsmodus hat große Bedienelemente und hält den Bildschirm an. Nach dem Einkauf räumst du erledigte Artikel auf einmal weg.</p>
+        </article>
+        <article class="feature">
+          <span class="feature-icon" aria-hidden="true">◎</span>
+          <h3>Zusammen einkaufen</h3>
+          <p>Teile Listen über deinen eigenen Server und lade deinen Haushalt per QR-Code oder Link ein. Gleiche Artikel landen in einer Zeile, die Mengen werden addiert und du siehst, wer sich was wünscht.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="demo wrap" id="demo" aria-labelledby="demo-title">
+      <div class="demo-copy">
+        <p class="eyebrow">INTERAKTIVE VORSCHAU</p>
+        <h2 id="demo-title">Einmal abhaken,<br>bitte.</h2>
+        <p>Probier direkt hier aus, wie sich eine Einkaufsliste anfühlt. Die Änderungen bleiben in dieser Vorschau.</p>
+        <img src="assets/markt.webp" loading="lazy" alt="" width="1536" height="1024">
+      </div>
+      <div class="list-card">
+        <div class="list-title">
+          <h3>Wocheneinkauf</h3>
+          <p id="count" aria-live="polite">4 offen · 5 gesamt</p>
+        </div>
+        <ul class="items" id="items">
+          <li><label><input type="checkbox"><span>Tomaten</span><small>500 g</small></label></li>
+          <li><label><input type="checkbox"><span>Zitronen</span><small>3 Stk.</small></label></li>
+          <li><label><input type="checkbox"><span>Hafermilch</span><small>2 l</small></label></li>
+          <li><label><input type="checkbox"><span>Rucola</span></label></li>
+          <li><label><input type="checkbox" checked><span>Sauerteigbrot</span><small>1 Stk.</small></label></li>
+        </ul>
+        <form id="add-item">
+          <label class="sr-only" for="item-name">Neuer Artikel</label>
+          <input id="item-name" name="article" placeholder="Neuer Artikel" required maxlength="80">
+          <button type="submit" class="button primary" aria-label="Artikel hinzufügen">+</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="hosting" id="selfhosting" aria-labelledby="hosting-title">
+      <div class="wrap hosting-inner">
+        <div>
+          <p class="eyebrow">OPTIONALES SELFHOSTING</p>
+          <h2 id="hosting-title">Dein Haushalt.<br>Dein Server.</h2>
+          <p>Wenn ihr Listen teilen wollt, könnt ihr den Server selbst mit Docker betreiben. Der Server liefert auch die Web-App aus, damit ihr eure Liste im Browser öffnen könnt.</p>
+          <a class="button secondary" data-hosting-link hidden>Selfhosting-Anleitung</a>
+        </div>
+        <dl>
+          <div><dt>Offline weiter einkaufen</dt><dd>Änderungen werden abgeglichen, sobald dein Gerät wieder Verbindung zum Server hat.</dd></div>
+          <div><dt>Ende-zu-Ende-verschlüsselt</dt><dd>Listen- und Artikelinhalte werden vor dem Abgleich auf den Geräten verschlüsselt.</dd></div>
+          <div><dt>Andere Apps anbinden</dt><dd>Über einen API-Schlüssel können andere Apps Artikel auf eine Liste setzen und den Kaufstatus abfragen.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="release wrap" id="android" aria-labelledby="release-title">
+      <img src="assets/app-icon.png" alt="" width="76" height="76" loading="lazy">
+      <h2 id="release-title">Bereit für den nächsten Einkauf?</h2>
+      <p data-release-copy>Der öffentliche Android-Download folgt zum Release. Bis dahin kannst du hier schon eine Liste ausprobieren.</p>
+      <a class="button primary" href="#demo" data-download-cta>Liste ausprobieren</a>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <a class="brand" href="#start"><img src="assets/app-icon.png" alt="" width="28" height="28">meinEinkauf</a>
+    <span>Kostenlos. Ohne Abo.</span>
+  </footer>
+</body>
+</html>
