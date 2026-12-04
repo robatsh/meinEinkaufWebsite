@@ -2,4 +2,5 @@
 window.meinEinkaufRelease = {
   androidUrl: "",
   selfHostingUrl: "",
+  sourceUrl: "",
 };

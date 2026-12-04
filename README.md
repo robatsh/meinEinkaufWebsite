@@ -10,9 +10,10 @@ Im Projektordner `py -m http.server 8765 --bind 127.0.0.1` ausführen und [die V
 
 1. In [release.js](release.js) unter `androidUrl` den öffentlich erreichbaren HTTPS-Link zur APK, zum Store oder zur Release-Seite eintragen. Beide Downloadbuttons wechseln automatisch von der Demo auf diesen Link.
 2. Optional unter `selfHostingUrl` die öffentliche Installationsanleitung eintragen. Das blendet den Link im Selfhosting-Abschnitt ein.
-3. Links in einem abgemeldeten Browser prüfen. In den Einstellungen des Website-Repos unter **Pages** den Branch `main` und das Verzeichnis `/ (root)` auswählen, wenn die Seite öffentlich online gehen soll.
+3. Sobald der App-Quellcode mit einer Open-Source-Lizenz öffentlich zugänglich ist, unter `sourceUrl` den HTTPS-Link eintragen. Der iOS-Abschnitt zeigt dann den Quellcode-Link und den direkten Aufruf zur Mitarbeit.
+4. Links in einem abgemeldeten Browser prüfen. In den Einstellungen des Website-Repos unter **Pages** den Branch `main` und das Verzeichnis `/ (root)` auswählen, wenn die Seite öffentlich online gehen soll.
 
-Bis zum Release bleiben beide Werte leer. Die Startseite und die interaktive Demo funktionieren in diesem Zustand vollständig. Die Demo speichert und überträgt keine Eingaben.
+Bis zur jeweiligen Veröffentlichung bleiben die Werte leer. Die Startseite und die interaktive Demo funktionieren in diesem Zustand vollständig. Die Demo speichert und überträgt keine Eingaben.
 
 ## Bilder
 

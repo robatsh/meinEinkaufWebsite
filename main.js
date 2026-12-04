@@ -26,6 +26,15 @@ if (hostingUrl) {
   link.hidden = false;
 }
 
+const sourceUrl = publicUrl(release.sourceUrl);
+if (sourceUrl) {
+  const link = document.querySelector("[data-source-link]");
+  link.href = sourceUrl;
+  link.hidden = false;
+  document.querySelector("[data-source-pending]").hidden = true;
+  document.querySelector("[data-source-ready]").hidden = false;
+}
+
 const items = document.querySelector("#items");
 const doneItems = document.querySelector("#done-items");
 const doneSection = document.querySelector("#done-section");
