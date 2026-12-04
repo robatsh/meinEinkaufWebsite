@@ -92,6 +92,28 @@
         <form id="add-item">
           <label class="sr-only" for="item-name">Neuer Artikel</label>
           <input id="item-name" name="article" placeholder="Neuer Artikel" required maxlength="80">
+          <label class="sr-only" for="item-quantity">Menge</label>
+          <input id="item-quantity" name="quantity" placeholder="Menge" inputmode="decimal" pattern="[0-9]+([,.][0-9]+)?" title="Zahl wie 2 oder 1,5" maxlength="16">
+          <label class="sr-only" for="item-unit">Einheit</label>
+          <select id="item-unit" name="unit">
+            <option value="">Einheit</option>
+            <option>Stk</option>
+            <option>g</option>
+            <option>kg</option>
+            <option>ml</option>
+            <option>l</option>
+            <option>Pck</option>
+            <option>Dose</option>
+            <option>Fl</option>
+            <option>Glas</option>
+            <option>Becher</option>
+            <option>Bund</option>
+            <option>Beutel</option>
+            <option>Netz</option>
+            <option>Kiste</option>
+            <option>Tafel</option>
+            <option>Rolle</option>
+          </select>
           <button type="submit" class="button primary" aria-label="Artikel hinzufügen">+</button>
         </form>
       </div>

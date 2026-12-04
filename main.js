@@ -42,6 +42,8 @@ const doneTitle = document.querySelector("#done-title");
 const count = document.querySelector("#count");
 const form = document.querySelector("#add-item");
 const field = document.querySelector("#item-name");
+const quantityField = document.querySelector("#item-quantity");
+const unitField = document.querySelector("#item-unit");
 const itemOrder = new Map(
   Array.from(document.querySelectorAll("#list-demo .items li"), (item, index) => [item, index]),
 );
@@ -80,6 +82,14 @@ form.addEventListener("submit", (event) => {
   checkbox.type = "checkbox";
   title.textContent = name;
   label.append(checkbox, title);
+  const quantity = quantityField.value.replace(".", ",");
+  const positiveQuantity = Number(quantity.replace(",", ".")) > 0 ? quantity : "";
+  const amount = [positiveQuantity, unitField.value].filter(Boolean).join(" ");
+  if (amount) {
+    const detail = document.createElement("small");
+    detail.textContent = amount;
+    label.append(detail);
+  }
   item.append(label);
   itemOrder.set(item, itemOrder.size);
   items.append(item);
